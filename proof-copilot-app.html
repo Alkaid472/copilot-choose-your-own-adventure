@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>MLH GHW Proof - Copilot Simple Application</title>
+<style>body{margin:0;background:#0b1020;color:#e8ecff;font-family:Segoe UI,Arial,sans-serif}
+.card{width:860px;margin:40px auto;background:#131a35;border:2px solid #4f7cff;border-radius:16px;padding:28px}
+h1{font-size:30px;margin:0 0 6px;color:#8fb3ff}
+h2{font-size:18px;color:#9fe3b0;margin:18px 0 6px}
+li{font-size:17px;line-height:1.6}
+a{color:#9ecbff;word-break:break-all}
+.stamp{display:inline-block;margin-top:18px;padding:8px 14px;border:2px solid #9fe3b0;border-radius:10px;color:#9fe3b0;font-weight:700}
+</style></head>
+<body>
+<div class="card">
+<h1>MLH Global Hack Week: Open Source Week</h1>
+<p style="font-size:19px">Challenge: Use GitHub Copilot to Build a Simple Application</p>
+<h2>What I built with GitHub Copilot</h2>
+<ul>
+<li>Prompted GitHub Copilot (github.com/copilot) to write a Python 3 CLI "choose your own adventure" game.</li>
+<li>Shared chat: https://github.com/copilot/c/76d730be-cec0-454e-bc67-d0afd837876d</li>
+<li>Public share link: https://github.com/copilot/share/807e423e-0260-8c72-8800-2840402461cb</li>
+<li>Published the code in a public repo: https://github.com/Alkaid472/copilot-choose-your-own-adventure</li>
+<li>adventure.py - 46 lines, commit 718843c04feae6d3cd6f11e087198462a44c19be, plus README.md and MIT LICENSE.</li>
+</ul>
+<h2>How to run it</h2>
+<ul><li>python3 adventure.py - then choose left/right and make your choices to win.</li></ul>
+<span class="stamp">CHALLENGE WORK COMPLETED - Alkaid472 - December 7, 2026</span>
+</div>
+<script>
+window.addEventListener("load", function(){
+  var c=document.createElement("canvas"); c.width=920; c.height=640;
+  var x=c.getContext("2d"); x.fillStyle="#0b1020"; x.fillRect(0,0,920,640);
+  x.fillStyle="#8fb3ff"; x.font="bold 32px Segoe UI, Arial, sans-serif";
+  x.fillText("MLH Global Hack Week: Open Source Week",40,80);
+  x.fillStyle="#e8ecff"; x.font="bold 24px Segoe UI, Arial, sans-serif";
+  x.fillText("Challenge: Use GitHub Copilot to Build a Simple Application",40,130);
+  x.font="18px Segoe UI, Arial, sans-serif"; x.fillStyle="#c9d6ff";
+  var lines=[
+    "Built a Python 3 CLI choose-your-own-adventure game with GitHub Copilot.",
+    "Copilot chat: github.com/copilot/c/76d730be-cec0-454e-bc67-d0afd837876d",
+    "Public share: github.com/copilot/share/807e423e-0260-8c72-8800-2840402461cb",
+    "Repo: github.com/Alkaid472/copilot-choose-your-own-adventure",
+    "adventure.py (46 lines) + README.md + MIT LICENSE, commit 718843c",
+    "Run it: python3 adventure.py",
+    "GitHub user: Alkaid472   -   December 7, 2026"
+  ];
+  lines.forEach(function(l,i){ x.fillText(l,40,190+i*38); });
+  x.strokeStyle="#9fe3b0"; x.lineWidth=3; x.strokeRect(40,470,470,58);
+  x.fillStyle="#9fe3b0"; x.font="bold 26px Segoe UI, Arial, sans-serif";
+  x.fillText("CHALLENGE WORK COMPLETED",66,508);
+  var a=document.createElement("a");
+  a.href=c.toDataURL("image/png"); a.download="proof-copilot-app.png"; a.click();
+});
+</script>
+</body></html>
